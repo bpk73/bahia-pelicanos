@@ -194,6 +194,57 @@
         }
         .aviso-estufa strong { color: var(--naranja); }
 
+        /* ── TERMO ── */
+        .termo-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+            margin-top: 14px;
+        }
+        .termo-stat {
+            background: var(--azul-claro);
+            border-radius: 8px;
+            padding: 10px 8px;
+            text-align: center;
+        }
+        .termo-stat .t-valor {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--azul);
+            line-height: 1.2;
+        }
+        .termo-stat .t-label {
+            font-size: 10px;
+            color: var(--azul-med);
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-top: 3px;
+        }
+        .termo-nota {
+            font-size: 11px;
+            color: var(--texto-sec);
+            margin-top: 8px;
+            font-style: italic;
+        }
+        .aviso-termo {
+            background: #fff8e1;
+            border-left: 4px solid #f9a825;
+            border-radius: 0 8px 8px 0;
+            padding: 12px 14px;
+            margin-top: 10px;
+            font-size: 13px;
+        }
+        .aviso-termo strong { color: #e65100; }
+        .aviso-alerta {
+            background: #fce4ec;
+            border-left: 4px solid #c62828;
+            border-radius: 0 8px 8px 0;
+            padding: 12px 14px;
+            margin-top: 10px;
+            font-size: 13px;
+        }
+        .aviso-alerta strong { color: #c62828; }
+
         /* ── CERRADURA STEPS ── */
         :root { --rojo: #c62828; --rojo-claro: #ffebee; }
         .c-step {
@@ -305,6 +356,69 @@
                 <span class="link-icon">📄</span>
                 <span class="link-text">
                     <strong>Manual cocina eléctrica</strong>
+                    Ver en Google Drive
+                </span>
+                <span class="link-arrow">›</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ── TERMO ELÉCTRICO ── -->
+    <div class="card" id="card-termo">
+        <div class="card-header" onclick="toggleCard('card-termo')">
+            <div class="card-icon icon-azul">🚿</div>
+            <span class="card-title">Agua Caliente — Termo Eléctrico</span>
+            <span class="card-arrow">▼</span>
+        </div>
+        <div class="card-body">
+            <div class="termo-grid">
+                <div class="termo-stat">
+                    <div class="t-valor">80 L</div>
+                    <div class="t-label">Capacidad</div>
+                </div>
+                <div class="termo-stat">
+                    <div class="t-valor">2.000 W</div>
+                    <div class="t-label">Potencia</div>
+                </div>
+                <div class="termo-stat">
+                    <div class="t-valor">153 min</div>
+                    <div class="t-label">Calentamiento</div>
+                </div>
+                <div class="termo-stat">
+                    <div class="t-valor">~3</div>
+                    <div class="t-label">Duchas aprox.</div>
+                </div>
+            </div>
+            <p class="termo-nota">* Estimación del fabricante: duchas de 5 min con caudal de 7 L/min. La cantidad real puede variar según duración, caudal y temperatura del agua.</p>
+
+            <div class="aviso-termo" style="margin-top:14px">
+                <strong>⚠️ Importante:</strong> Si varios huéspedes se duchan en poco tiempo, la reserva puede agotarse. En ese caso el agua puede salir tibia o fría hasta que el termo recupere temperatura.
+            </div>
+
+            <ul class="rec-list" style="margin-top:12px">
+                <li>
+                    <span class="rec-icon">🚿</span>
+                    <span>Prefiere duchas breves y evita dejar correr el agua innecesariamente.</span>
+                </li>
+                <li>
+                    <span class="rec-icon">👥</span>
+                    <span>Si son varios huéspedes, organiza las duchas y deja tiempo entre usos cuando sea necesario.</span>
+                </li>
+                <li>
+                    <span class="rec-icon">💧</span>
+                    <span>Recuerda cerrar bien las llaves después de usar el agua.</span>
+                </li>
+            </ul>
+
+            <div class="aviso-alerta" style="margin-top:12px">
+                <strong>¿Te quedaste sin agua caliente?</strong><br>
+                No significa que el termo esté fallando — la reserva puede haberse agotado. Deja de usar agua caliente y espera aproximadamente <strong>153 minutos</strong> para que el equipo recupere temperatura. Si el problema persiste o notas fugas, ruidos inusuales o agua cerca de componentes eléctricos, informa al anfitrión.
+            </div>
+
+            <a class="link-item" href="https://drive.google.com/file/d/1rPD3gn8ClysSRMpuI7oxuKNXAVezNl4L/view" target="_blank" style="margin-top:12px">
+                <span class="link-icon">📄</span>
+                <span class="link-text">
+                    <strong>Guía completa del termo eléctrico</strong>
                     Ver en Google Drive
                 </span>
                 <span class="link-arrow">›</span>
